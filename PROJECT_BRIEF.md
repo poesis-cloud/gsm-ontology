@@ -22,7 +22,7 @@ Content here is **schema, not application logic**: JSON Schema archetypes and Di
 
 This repo has no execution architecture of its own. It is a **content source** read by:
 
-1. **SIS** (`sis-code-sourcer`) or manual authoring in **OIP** — posts Contributions referencing these archetypes.
+1. **SIE** Code Sourcer (`sie-code-sourcer`) or manual authoring in **OIP** — posts Contributions referencing these archetypes.
 2. **SIE Definition Manager** — validates ascription statements against these schemas at `POST /api/v1/ascriptions` time.
 
 ## 5. Key Files Map
